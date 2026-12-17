@@ -1,8 +1,8 @@
 # Libre-Inspired Kitchen Perfume
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3-blue.svg)](main.py)
+[![make.fun bounty](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e.svg)](https://make.fun/competitions/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+[![make.fun rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/janiyabautista613/perfumery-libre-dec17/rank.svg)](https://make.fun/competitions/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+[![make.fun reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/janiyabautista613/perfumery-libre-dec17/reward.svg)](https://make.fun/competitions/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
 
 A short, beginner-friendly DIY perfume recipe inspired by Libre's public
 notes — lavender, mandarin, blackcurrant and petitgrain on top; lavender,
